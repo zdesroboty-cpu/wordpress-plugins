@@ -1,0 +1,65 @@
+// Front end + editor. Override the accent with --ccs-accent in your theme.
+$radius: 15px;
+
+.wp-block-ccs-category-search {
+	--ccs-accent: #235398;
+
+	position: relative; // anchor for the dropdown; width comes from the theme layout
+
+	.ccs-input {
+		width: 100%;
+		box-sizing: border-box;
+		padding: 8px 12px;
+		font-size: 16px; // 16px stops iOS from zooming in on focus
+		border: 2px solid var(--ccs-accent);
+		border-radius: $radius;
+		background: #fff;
+		color: inherit;
+	}
+
+	.ccs-results {
+		position: absolute;
+		top: 100%;
+		left: 0;
+		right: 0;
+		z-index: 1000;
+		max-height: 240px;
+		margin: 4px 0 0;
+		padding: 0;
+		overflow-y: auto;
+		list-style: none;
+		background: #fff;
+		border: 1px solid #eee;
+		border-radius: 8px;
+		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	}
+
+	.ccs-item {
+		border-bottom: 1px solid #eee;
+
+		&:last-child {
+			border-bottom: 0;
+		}
+
+		a {
+			display: block;
+			padding: 10px 12px;
+			color: #333;
+			text-decoration: none;
+		}
+
+		&:hover,
+		&[aria-selected="true"] {
+			background: #f3f6fb;
+		}
+
+		&.is-synonym a {
+			font-style: italic;
+		}
+	}
+
+	.ccs-empty {
+		margin: 8px 0 0;
+		color: #b32d2e;
+	}
+}

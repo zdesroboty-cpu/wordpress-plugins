@@ -1,0 +1,5 @@
+// Editor only: the preview input must not look clickable.
+.wp-block-ccs-category-search .ccs-input {
+	cursor: default;
+	pointer-events: none;
+}
