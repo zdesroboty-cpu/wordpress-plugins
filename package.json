@@ -1,0 +1,31 @@
+{
+  "name": "wordpress-plugins",
+  "private": true,
+  "description": "Build tooling for the block editor parts of the plugins in this repo.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "npm run build:search && npm run build:autocomplete",
+    "build:search": "wp-scripts build --webpack-src-dir=custom-category-search/src --output-path=custom-category-search/build",
+    "build:autocomplete": "wp-scripts build category-autocomplete/src/index.js --output-path=category-autocomplete/build",
+    "start:search": "wp-scripts start --webpack-src-dir=custom-category-search/src --output-path=custom-category-search/build",
+    "start:autocomplete": "wp-scripts start category-autocomplete/src/index.js --output-path=category-autocomplete/build",
+    "lint:js": "wp-scripts lint-js custom-category-search/src category-autocomplete/src"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^38.0.1"
+  },
+  "dependencies": {
+    "@wordpress/block-editor": "^20.3.1",
+    "@wordpress/blocks": "^17.4.1",
+    "@wordpress/components": "^45.2.1",
+    "@wordpress/compose": "^9.4.1",
+    "@wordpress/core-data": "^9.4.1",
+    "@wordpress/data": "^11.4.1",
+    "@wordpress/editor": "^16.4.1",
+    "@wordpress/element": "^10.4.1",
+    "@wordpress/html-entities": "^5.4.1",
+    "@wordpress/i18n": "^7.4.1",
+    "@wordpress/notices": "^6.4.1",
+    "@wordpress/plugins": "^8.4.1"
+  }
+}

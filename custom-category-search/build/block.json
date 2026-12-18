@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ccs/category-search",
+  "version": "2.0.0",
+  "title": "Category Search",
+  "category": "widgets",
+  "icon": "search",
+  "description": "Live search over categories, including their synonyms.",
+  "keywords": [
+    "search",
+    "category",
+    "taxonomy",
+    "synonyms"
+  ],
+  "textdomain": "custom-category-search",
+  "attributes": {
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "noResults": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "color": {
+      "background": true,
+      "text": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}
